@@ -1,0 +1,12 @@
+{
+  "name": "tugas15-cloud",
+  "version": "1.0.0",
+  "description": "Cloud computing project",
+  "main": "app/server.js",
+  "scripts": {
+    "start": "node app/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

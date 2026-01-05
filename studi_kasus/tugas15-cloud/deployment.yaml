@@ -1,0 +1,31 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: tugas15-app
+  labels:
+    app: tugas15-app
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: tugas15-app
+  template:
+    metadata:
+      labels:
+        app: tugas15-app
+    spec:
+      containers:
+      - name: tugas15-container
+        image: tugas15-cloud:latest
+        ports:
+        - containerPort: 3000
+        env:
+        - name: PORT
+          value: "3000"
+        resources:
+          requests:
+            memory: "64Mi"
+            cpu: "250m"
+          limits:
+            memory: "128Mi"
+            cpu: "500m"
